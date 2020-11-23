@@ -33,5 +33,19 @@ I began making the game by creating a new 3D Game project in Unity. I created a 
 
 #### 14th of November 2020
 
+#### 15th of November 2020
+
+#### 16th of November 2020
+
+#### 17th of November 2020
+
+#### 18th of November 2020
+
+#### 19th of November 2020
+
+
+
+
+
 
 ##### END OF DEVELOPER DIARY
