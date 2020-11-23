@@ -19,7 +19,7 @@ Game Implementations:
 
 # Meeting with the Designer
 #### Meeting 1 - 21st of October 2020
-I messaged the designer on Microsoft Teams and asked for the design document. Shortly After they sent it and had a look I got the impression that the design of the game is very open leaving me to actually further the design. Which meant that the design was up to me as long as it was an Endless 3D Runner. This gives me lots of freedom as a developer. After this meeting I did research on the game and began to watch Unity tutorials to have a better idea of what to do and to plan ahead. I put together a Plan for the game just to get to know what the world is going to look like and to get a feel how the game would actually play. This Plan brings me to my next meeting with my designer.
+I messaged the designer on Microsoft Teams and asked for the design document. Shortly after they sent it and had a look I got the impression that the design of the game is very open leaving me to actually further the design. Which meant that the design was up to me as long as it was an Endless 3D Runner. This gives me lots of freedom as a developer. After this meeting I did research on the game and began to watch Unity tutorials to have a better idea of what to do and to plan ahead. I put together a Plan for the game just to get to know what the world is going to look like and to get a feel how the game would actually play. This Plan brings me to my next meeting with my designer.
 
 #### Meeting 2 - 23rd of October 2020
 
