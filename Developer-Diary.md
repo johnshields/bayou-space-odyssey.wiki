@@ -1,5 +1,5 @@
-# A BAYOU-SPACE ODDYSSEY
-### Mobile Application Development 3 Project
+## A BAYOU-SPACE ODDYSSEY
+#### Mobile Application Development 3 Project
 #### John Shields - G00348436
 
 # Introduction
