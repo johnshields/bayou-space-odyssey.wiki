@@ -52,12 +52,17 @@ After my short break a I came across the PlayerPrefs. This was just the thing I 
 #### 18th of November 2020
 When I thought I had met the hardest thing to implement in the game another one comes along and proves to be much harder! First I wanted to actually give the game Options. So I first tried to set up a volume level and then I realized that wasn't very necessary since this can be controls by the device the is being played on. I decided to allow the player to choose was resolution would they like to play in. This [tutorial](https://www.youtube.com/watch?v=n-JVAOAOYbg&ab_channel=Anxoxunity3D) helped me set up a UI and the options of having the game to be in Low (1152x646), Medium (1280x1010), HD (1920x1080) and Default which is HD. This would only work in an actual build of the game so I will have to test to see if this actually works.
 
-Now comes the hard part. Changing the control mechanisms in game. I followed this [four part tutorial series](https://www.youtube.com/watch?v=HZVqFIRmdNs&ab_channel=inScopeStudios) and this helped me set up a UI for the player change the controls. The player can change the control from WASD and Space to what ever they wanted (except for the shift keys and mouse). This is saved by the PlayerPrefs which I used earlier to make the bolts save but this did not work like the bolts. When the player starts the game after changing the controls the game automatically resets them to WASD and Space. I began to think something was wrong with my code but I went back to the Control Option and my edited controls were still there. I decided to call it a day as I had already got a lot done.
+Now comes the hard part. Changing the control mechanisms in game. I followed this [four part tutorial series](https://www.youtube.com/watch?v=HZVqFIRmdNs&ab_channel=inScopeStudios) and this helped me set up a UI for the player change the controls. The player can change the controls from WASD and Space to what ever they wanted (except for the shift keys and mouse). This is saved by the PlayerPrefs which I used earlier to make the bolts save but this did not work like the bolts. When the player starts the game after changing the controls the game automatically resets them to WASD and Space. I began to think something was wrong with my code but I went back to the Control Option and my edited controls were still there. I messaged the youtuber and asked if this only works in an actual build of the game like the Resolution Controls but no he said it should also work in the Unity Editor. I decided to call it a day as I had already got a lot done.
+
+I also met with the designer on this day and we discussed some changes that I would later implement into the game.
 
 #### 19th of November 2020
+I wanted to update the UI as it was a bit clunky and did not resize. I updated the UI on all the menus with a green and navy colour scheme. I tried once again to get the Control Options working but I again failed to do so. I will have to look into this more.
 
+#### 23rd of November 2020
+I wanted to work on the game levels more that the Controls Options to get an actual game working. So I am now designing Level 2. I bought an [Animal Assets pack](https://assetstore.unity.com/packages/3d/characters/animals/animal-pack-deluxe-99702) from the store as these best suited my needs. I put the bears, crocodiles and frogs throughout the level and added the enemy script to them. They work much the same as the spider on Level 1.
 
-
+#### Next working day
 
 
 
