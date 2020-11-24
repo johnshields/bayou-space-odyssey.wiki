@@ -1,7 +1,8 @@
+***
 # *A Bayou-Space Odyssey*
 #### Mobile Application Development 3 Project
 #### John Shields - G00348436
-
+***
 # Introduction
 This Developer Diary reports the development of the game *'A Bayou-Space Odyssey'*. This game was designed by another student and it is begin developed by me. This game's development will be over the first semester of fourth year. The game's design document leaves the design to be very open. This means that a lot of changes can happen to the game.
 
@@ -16,7 +17,7 @@ Game Implementations:
 * Main Menu
 * In Game Menus
 * Options Menu - Resolution Options and Controls Mechanics
-
+***
 # Meetings with the Designer
 #### Meeting 1 - 21st of October 2020
 I messaged the designer on Microsoft Teams and asked for the design document. Shortly after he sent it and I had a look and I got the impression that the design of the game is very open leaving me to actually further the design. Which meant that the design was up to me as long as it was an Endless 3D Runner. This gives me lots of freedom as a developer. After this meeting I did research on the game and began to watch Unity tutorials to have a better idea of what to do and to plan ahead. I put together a Plan for the game just to get to know what the world is going to look like and to get a feel how the game would actually play. This Plan brings me to my next meeting with my designer.
@@ -28,7 +29,7 @@ I messaged  the designer the Plan and he were very supportive of my ideas. This 
 A few weeks passed and I had began to develop the game and with that I wanted to make a few of changes to it's design so I messaged the designer to discuss these changes. The first change is the controls. I have them set up for WASD and space to jump and I think it's actually better to allow the play to control the player going forward as it isn't really an endless runner as it has different levels. The second change was the score system. I wanted to alter it from distance to the bolt pick ups. I believe this would work better since the game has different levels and each level has an ending point. The third change was to change the power up of 'double jump' to 'double bolts'. I thought that the 'double jump' didn't actually add an advantage to the player so it was quite the pointless power up. The designer agreed to these changes. I also sent some screenshots of the game and he seemed to be impressed.
 
 #### Meeting 4 - To be had ...
-
+***
 # The Development Process
 #### 13th of November 2020
 I began making the game by creating a new 3D Game project in Unity. I created a terrain and edited the textures to make it look like a desert. Next I got the ['Sleek Toon Bot'](https://assetstore.unity.com/packages/3d/characters/robots/sleek-toon-bot-free-34490) asset from the [Unity Asset Store](https://assetstore.unity.com/). I spent some time looking at different characters and this one seem perfect for the game. The asset already had the animations of Idle, Walk, Run and Attack. I decided will be mainly using Idle and Run. The asset worked right out of the box but the player controls did not suit the game. I followed this [tutorial](https://www.youtube.com/watch?v=Fn1Pm6nnPVk&ab_channel=Quick%27nDirty) to help me make a script for the player movements. This tutorial also helped me with getting the camera to follow the player which also needed a script for the camera. With these two function now in place I now had a player that can run in all directions with the camera following closely behind. Next step was to get the player to jump. We had covered this in a [lab](https://web.microsoftstream.com/video/480d739f-5c41-42a4-91ef-6c9b83b6c4fa?referrer=https:%2F%2Flearnonline.gmit.ie%2F) in the course so this was pretty easy to implement. Now that the player movement has been fully implemented I could now design the level. 
