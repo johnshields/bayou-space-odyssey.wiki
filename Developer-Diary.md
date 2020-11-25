@@ -65,10 +65,10 @@ I wanted to update the UI as it was a bit clunky and did not resize. I updated t
 #### 23rd of November 2020
 I wanted to work on the game levels more that the Controls Options to get an actual game working. So I am now designing Level 2. I bought an [Animal Assets pack](https://assetstore.unity.com/packages/3d/characters/animals/animal-pack-deluxe-99702) from the store as these best suited my needs. I put the bears, crocodiles and frogs throughout the level and added the enemy script to them. They work much the same as the spider on Level 1.
 
-#### Next working day
+#### 25th of November 
+I've been working on Level 2 a lot, it is almost completed. The level is 3 times the size of level 1. To make it a bit harder than the previous level there are far more enemies to get past and Kal is a bit slower as he is running through mud. I think I've done well with creating the bayou atmosphere. I got some really nice [trees](https://assetstore.unity.com/packages/3d/vegetation/trees/mobile-tree-package-18866) and [materials](https://assetstore.unity.com/packages/2d/textures-materials/floors/swamp-grass-material-137091) for the level. The [fallen tree barriers](https://assetstore.unity.com/packages/3d/fallen-tree-barrier-free-49089) do take a bit long to render but they still work great. At the end of the level Kal's ship is found buried in the mud. This ship is the same ship from the Level 2 Portal I mentioned earlier. 
 
-
-
+### NEXT WORKING DAY
 
 ***
 END OF DEVELOPER DIARY
