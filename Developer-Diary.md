@@ -68,7 +68,8 @@ I wanted to work on the game levels more that the Controls Options to get an act
 #### 25th of November 
 I've been working on Level 2 a lot, it is almost completed. The level is 3 times the size of level 1. To make it a bit harder than the previous level there are far more enemies to get past and Kal is a bit slower as he is running through mud. I think I've done well with creating the bayou atmosphere. I got some really nice [trees](https://assetstore.unity.com/packages/3d/vegetation/trees/mobile-tree-package-18866) and [materials](https://assetstore.unity.com/packages/2d/textures-materials/floors/swamp-grass-material-137091) for the level. The [fallen tree barriers](https://assetstore.unity.com/packages/3d/fallen-tree-barrier-free-49089) do take a bit long to render but they still work great. At the end of the level Kal's ship is found buried in the mud. This ship is the same ship from the Level 2 Portal I mentioned earlier. 
 
-### NEXT WORKING DAY
+### 30th of November
+I decided to create an actual build of the game to see if the Resolution Options worked. Med, HD and Default worked. Low did nothing so I picked a different resolution 640x480 and that worked. I then went on to finish designing Level 2. Level 2 is now complete with it being much longer than Level 1. There are more enemies, more bolts, more obstacles and Kal's ship is at the very end!
 
 ***
 END OF DEVELOPER DIARY
