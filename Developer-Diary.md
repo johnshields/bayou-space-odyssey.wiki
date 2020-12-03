@@ -71,5 +71,8 @@ I've been working on Level 2 a lot, it is almost completed. The level is 3 times
 #### 30th of November
 I decided to create an actual build of the game to see if the Resolution Options worked. Med, HD and Default worked. Low did nothing so I picked a different resolution, 640x480 and that worked. I then went on to finish designing Level 2. Level 2 is now complete with it being much longer than Level 1. There are more enemies, more bolts, more obstacles and Kal's ship is at the very end!
 
+#### 3rd of December
+I have been working on Level 3. As it is twice the size of Level 2 Kal can run faster and jump higher. This actually suits the level as it is on Mars. There are many enemies on Level 3 that are much harder to dodge compared to the last two level. There is also more Golden Bolts to be collected. This Level is challenging to get through so I thought it would be good to give the player some extra rewards. Kal's home can be found at the very end and that is the very last point of the game. The next scene will be a almost like a podium for the player and it will display their score form their play through.
+
 ***
 END OF DEVELOPER DIARY
