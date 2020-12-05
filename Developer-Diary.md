@@ -4,7 +4,7 @@
 #### John Shields - G00348436
 ***
 # Introduction
-This Developer Diary reports the development of the game *'A Bayou-Space Odyssey'*. This game was designed by another student and it is begin developed by me. This game's development will be over the first semester of fourth year. The game's design document leaves the design to be very open. This means that a lot of changes can happen to the game.
+This Developer Diary reports the development of the game *'A Bayou-Space Odyssey'*. This game was designed by another student and it is being developed by me. This game's development will be over the first semester of fourth year. The game's design document leaves the development to be very open. This means that a lot of changes can happen to the game.
 
 Game Implementations:
 * Player Movement and Mechanics
