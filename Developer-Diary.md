@@ -90,7 +90,7 @@ I have implemented a Multiplayer Menu where 2 Players can select which character
 I have updated the UI on the Bolt Counter in Single Player. It is much easier to see now. I've also redesigned the pause button as that also was hard to see. I have fixed the '¡Invincible!' power up problem on Level 3. The Player can no longer pass through enemies if they respawn. The game is pretty much finished now. I just need to finish the audio.
 
 #### 6th of December
-I have fixed the In-Game over lapping UI (Pause Menu + Bolt Counter). I have also added 'LAST GAME BOLTS: 000' to the Main Menu to display how many Bolts the player Player collected in their last playthrough. I updated the controls menu to have a different colour scheme for each control layout just to make the different controls look more separated and unique.
+I have fixed the In-Game over lapping UI (Pause Menu + Bolt Counter). I have also added 'LAST GAME BOLTS: 000' to the Main Menu to display how many Bolts the Player collected in their last playthrough. I updated the controls menu to have a different colour scheme for each control layout just to make the different controls look more separated and unique.
 
 ### NEXT WORKING DAY
 
