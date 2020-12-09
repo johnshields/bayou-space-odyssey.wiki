@@ -4,7 +4,7 @@
 #### John Shields - G00348436 (Game Developer)
 
 # *A Bayou-Space Odyssey*
-###### 3D runner game.
+###### A 3D runner game made with Unity.
 ***
 # Introduction
 This Developer Diary reports the development of the Game *'A Bayou-Space Odyssey'*. This Game was designed by another student and it is being developed by me. This Game's development will be over the first semester of fourth year. The Game's design document leaves the development to be very open. This means that a lot of changes can happen to the Game.
