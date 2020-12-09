@@ -2,8 +2,9 @@
 # *A Bayou-Space Odyssey*
 #### Mobile Application Development 3 Project
 
-#### Éoghan Muldoon - G00358767 (Designer)
-#### John Shields - G00348436 (Developer)
+#### Éoghan Muldoon - G00358767 (Game Designer)
+#### John Shields - G00348436 (Game Developer)
+
 ***
 # Introduction
 This Developer Diary reports the development of the Game *'A Bayou-Space Odyssey'*. This Game was designed by another student and it is being developed by me. This Game's development will be over the first semester of fourth year. The Game's design document leaves the development to be very open. This means that a lot of changes can happen to the Game.
