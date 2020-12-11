@@ -5,9 +5,7 @@
 
 # *A Bayou-Space Odyssey*
 ###### A 3D runner game made with Unity.
-***
-# Developer diary
-***
+
 # Introduction
 This Developer Diary reports the development of the Game *'A Bayou-Space Odyssey'*. This Game was designed by another student and it is being developed by me. This Game's development will be over the first semester of fourth year. The Game's design document leaves the development to be very open. This means that a lot of changes can happen to the Game.
 
