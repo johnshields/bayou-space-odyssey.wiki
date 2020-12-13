@@ -1,0 +1,27 @@
+# Mobile Application Development 3 Project
+
+#### Éoghan Muldoon - G00358767 (Game Designer)
+#### John Shields - G00348436 (Game Developer)
+
+# *A Bayou-Space Odyssey*
+###### A 3D runner game.
+
+Single Player synopsis: Kal has crash landed on earth and has been separated from his ship.
+Kal has to get back to his ship and fly to mars to return home!
+
+Multiplayer synopsis: Play against a friend and decided between the both of you who plays as Kal and Cronk. 
+Fight through all 3 levels and collect as many Bolts as you can! Whoever Collects the most Bolts wins!
+
+###### Made with Unity.
+
+# Developer Diary
+The Developer Diary can be found [here.](https://github.com/johnshields/Mobile-App-Game/wiki/Developer-Diary).
+
+# Testing
+A Test Plan of the game can be found [here](https://github.com/johnshields/MAD_3_Game/blob/main/Plans%20%26%20Documentation/docs/Game%20Test%20Plan.pdf).
+
+# Music Credits
+All music are sound effects are credited [here]().
+
+# References
+All references can be found [here]()
