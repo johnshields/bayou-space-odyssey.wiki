@@ -19,3 +19,6 @@
   - [The Hal 9000](https://g.co/kgs/AXmNbE)
   - [Racket and Clank](https://g.co/kgs/ATJdS7)
   - [Cronk](https://ratchetandclank.fandom.com/wiki/Cronk)
+
+***
+##### END OF REFERENCES
