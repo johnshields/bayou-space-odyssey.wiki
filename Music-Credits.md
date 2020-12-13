@@ -1,5 +1,3 @@
-#### MUSIC USED IN GAME
-
 ***
 This is a personal project for college.
 I do not intend to make a profit.
@@ -34,4 +32,5 @@ If I do so I will make the necessary changes.
 All sound effects came from [freesound.org](https://freesound.org)
 
 ***
-#### MUSIC USED IN GAME
+
+#### END OF MUSIC CREDITS
