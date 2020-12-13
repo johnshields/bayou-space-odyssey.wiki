@@ -106,7 +106,7 @@ The set up process took a while but I eventually got it working. With Unity Coul
 ***
 # All Changes Implemented
 * Plan of the Game 
-  - 3 Level structure 
+  - 3 Level structure.
   - Player has to get through one level to get to the next.
 * Gameplay Controls 
   - Allow the Player to control if the character moves forwards and backwards.
