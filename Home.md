@@ -14,14 +14,19 @@ Fight through all 3 levels and collect as many Bolts as you can! Whoever Collect
 
 ###### Made with Unity.
 
-# Developer Diary
+***
+
+## Developer Diary
 The Developer Diary can be found [here.](https://github.com/johnshields/Mobile-App-Game/wiki/Developer-Diary).
 
-# Testing
+## Testing
 A Test Plan of the game can be found [here](https://github.com/johnshields/MAD_3_Game/blob/main/Plans%20%26%20Documentation/docs/Game%20Test%20Plan.pdf).
 
-# Music Credits
-All music are sound effects are credited [here]().
+## Music Credits
+All music are sound effects are credited [here](https://github.com/johnshields/MAD_3_Game/wiki/Music-Credits).
 
-# References
-All references can be found [here]()
+## References
+All references can be found [here](https://github.com/johnshields/MAD_3_Game/wiki/References).
+
+***
+##### END OF HOME
