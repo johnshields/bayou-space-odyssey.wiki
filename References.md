@@ -1,4 +1,4 @@
-* Damien Costello, the lecture of the module and tutor for this project.
+* Lab Tutorials by Damien Costello, the lecturer of the module.
   - [Player jump](https://web.microsoftstream.com/video/480d739f-5c41-42a4-91ef-6c9b83b6c4fa?referrer=https:%2F%2Flearnonline.gmit.ie%2F)
   - [Enemies](https://web.microsoftstream.com/video/2a82150f-9a5d-4fe6-b5b2-a796b181dc23)
   - [Portals](https://web.microsoftstream.com/video/b3cc0027-0261-4084-b756-502625abdc41)
