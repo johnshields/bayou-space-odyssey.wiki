@@ -22,7 +22,7 @@ The Design Document of the Game can be found [here](https://github.com/johnshiel
 The Developer Diary can be found [here.](https://github.com/johnshields/Mobile-App-Game/wiki/Developer-Diary).
 
 ## Testing
-A Test Plan of the game can be found [here](https://github.com/johnshields/MAD_3_Game/blob/main/Plans%20%26%20Documentation/docs/Game%20Test%20Plan.pdf).
+A Test Plan of the Game can be found [here](https://github.com/johnshields/MAD_3_Game/blob/main/Plans%20%26%20Documentation/docs/Game%20Test%20Plan.pdf).
 
 ## Music Credits
 All music are sound effects are credited [here](https://github.com/johnshields/MAD_3_Game/wiki/Music-Credits).
