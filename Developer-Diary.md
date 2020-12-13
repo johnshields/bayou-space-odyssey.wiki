@@ -122,4 +122,8 @@ The set up process took a while but I eventually got it working. With Unity Coul
 Now that the Game is complete the Designer and I are very pleased with the final product. I believe I have met all the requirements for the Game. I had some nice changes for the Game that the Designer agreed with. I believe these changes makes the user experience better, more interactive and enjoyable. Working with Éoghan was a pleasure. He was very open to the changes and he always seemed to be interested to see the progression of the Game. With this project I have discovered that I love Game Development and I hope to do a lot more of it in the future.  
 
 ***
+#### References
+All references can be found [here](https://github.com/johnshields/MAD_3_Game/wiki/References).
+
+***
 ##### END OF DEVELOPER DIARY
