@@ -113,7 +113,7 @@ The set up process took a while but I eventually got it working. With Unity Coul
 * Score System 
   - Altered from distance to the bolt pick-ups.
 * Power Ups
-  - 'Double Jump' to 'Double Bolts'
+  - 'Double Jump' to 'Double Bolts'.
 * Control Mechanisms
   - Allowing the Player to control the character with '1234', 'TFGH' and the arrow keys as well as 'WASD' and the 'Space Bar'.
 
