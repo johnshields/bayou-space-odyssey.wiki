@@ -37,4 +37,4 @@ All sound effects came from [freesound.org](https://freesound.org).
 
 ***
 
-#### END OF MUSIC CREDITS
+##### END OF MUSIC CREDITS
