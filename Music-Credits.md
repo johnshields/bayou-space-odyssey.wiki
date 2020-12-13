@@ -35,7 +35,7 @@ If I do so I will make the necessary changes.
 ***
 
 ## Sound Effects
-All sound effects came from [freesound.org](https://freesound.org)
+All sound effects came from [freesound.org](https://freesound.org).
 
 ***
 
