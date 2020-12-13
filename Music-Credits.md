@@ -1,7 +1,5 @@
 ***
-This is a personal project for college.
-I do not intend to make a profit.
-If I do so I will make the necessary changes.
+#### This is a personal project for college. I do not intend to make a profit. If I do so I will make the necessary changes.
 ***
 ## Main Menu
 [Also sprach Zarathustra, Op. 30](https://youtu.be/QwxYiVXYyVs)
