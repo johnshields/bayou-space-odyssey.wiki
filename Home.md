@@ -14,7 +14,7 @@ Fight through all 3 levels and collect as many Bolts as you can! Whoever Collect
 
 ###### Made with Unity.
 ***
-### Play the Game!
+# Play the Game!
 
 ###### Playable versions:
 
