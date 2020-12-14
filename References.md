@@ -8,6 +8,7 @@
   - [Rotate Objects](https://www.youtube.com/watch?v=OwIE3GI8Rdg&t=87s&ab_channel=OXMONDTutorials)
   - [Main Menu](https://www.youtube.com/watch?v=-GWjA6dixV4)
   - [Pause Menu](https://www.youtube.com/watch?v=9dYDBomQpBQ&t=203s&ab_channel=BMo)
+  - [Respawn](https://youtu.be/nBgCeJBMT0k)
   - [Score Counter](https://www.youtube.com/watch?v=-EIXQHxoicg&t=96s&ab_channel=AlexanderZotov)
   - [Continuous Score -- Don't destroy on load](https://forum.unity.com/threads/continuous-score-dont-destroy-on-load.381567/)
   - [Updating GUI.Label for Score](https://answers.unity.com/questions/228803/updating-guilabel-for-score.html)
