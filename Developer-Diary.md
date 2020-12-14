@@ -31,7 +31,7 @@ The Game is almost finished but there was some late minute changes that I had to
 I messaged the Designer to let him know that the Game is finished. He looks forward to seeing the Game in action at the presentation. We had a pleasure working together to make this Game. 
 
 #### Meeting 6 - 14th of December
-Now that I had a build of the entire Game I sent the Designer a .zip file of the it. He played it and was quite impressed and was glad that he eventually  got the chance to play it.
+Now that I had a build of the entire Game I sent the Designer a .zip file of it. He played it and was quite impressed and was glad that he eventually  got the chance to play it.
 
 ***
 # The Development Process
