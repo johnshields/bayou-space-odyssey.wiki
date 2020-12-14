@@ -30,6 +30,9 @@ The Game is almost finished but there was some late minute changes that I had to
 #### Meeting 5 - 9th of December 
 I messaged the Designer to let him know that the Game is finished. He looks forward to seeing the Game in action at the presentation. We had a pleasure working together to make this Game. 
 
+#### Meeting 6 - 14th of December
+Now that I had a build of the entire Game I sent the Designer a .zip file of the it. He played it and was quite impressed and was glad that he eventually  got the chance to play it.
+
 ***
 # The Development Process
   - 2020
@@ -98,7 +101,7 @@ The Game is finally finished!
 ***
 # The Build Process
   - 2020
-#### 10th - 13th of December 
+#### 10th - 14th of December 
 Now that the Game was finished I decided to make an entire build of it. I edited the player settings with the Game's logos and made my own cursor for the game. To build the Game I thought this would be as simple as setting up the build and player setting and then clicking 'Build'. This was not the case. To build the Game locally would take over 60 hours. This was not ideal as I did not want to leave my laptop on for this amount of time. Even then It could crash at 50 hours in and I would have to start it all over again. At first I was a bit baffled as I did not expect the build process to be this long. I attempted a build locally just to see it would speed up over time. The hours went by and it still remained the same. I began to do some research to see was there any way to reduce the build time. There were many suggestions to edit the light, graphics and player settings. I tried all of this and I reduced some textures throughout the Levels but it only reduced the time by a fraction. Then I noticed in the build settings, above the 'Build' button there was a hyperlink saying 'Learn about Unity Cloud Build'. I clicked the link and did some research. 
 
 The set up process took a while but I eventually got it working. With Unity Could Build you can build your games on the cloud instead of doing it locally this meant that I didn't have to leave my laptop on while the game builds. I set up a new GitHub repository just for this service. The cloud builds the game from my repository so if I commit any changes it will automatically begin a new build with these new changes. This is extremely useful. Now that I had this all set up I left the Game to build overnight. By the morning the game was built. It took 9 and a half hours. Which is much better than 60! I launched the Game and it ran very well but there was some minor issues with the screen scaling in the Multiplayer Menu and the EndBoxes. I open Unity again and fixed these issues by setting the UI Canvases from 'constant pixel size' to 'scale with screen size'. I had done this for other Levels but for these it must of slipped my mind. Now with these changes in place I committed to the Game build repository and began a new Build. When the build was finished I launched the Game and played though it entirely. Now that I actually have an actual playable version of the game that I can always keep I am extremely happy and even more pleased with the final product.
