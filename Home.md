@@ -41,6 +41,7 @@ Collect Bolts throughout the Levels to get a score.
 #### Portal Bolt = +10
 
 ## Enemies & Obstacles :smiling_imp:
+Avoid these at all costs!
 ## Level 1 - The Desert :cactus:
 #### Spider
 #### Road Blocks
@@ -60,6 +61,7 @@ Collect Bolts throughout the Levels to get a score.
 #### Spacepods
 
 ## Power Ups :exclamation:
+Use these to your advantage!
 #### Invincible 
 #### Double Bolts
 
