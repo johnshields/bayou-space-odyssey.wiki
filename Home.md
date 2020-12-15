@@ -66,7 +66,6 @@ Use these to your advantage!
 #### ¡Double Bolts!
 
 ***
-#
 # Game Documentation 
 ## Design Document
 The Design Document of the Game can be found [here](https://github.com/johnshields/MAD_3_Game/blob/main/Plans%20%26%20Documentation/docs/Design%20Document.pdf).
