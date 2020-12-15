@@ -41,19 +41,19 @@ Collect bolts throughout the Levels to get a score.
 #### Portal Bolt = +10
 
 ## Enemies & Obstacles :smiling_imp:
-## Level 1 - The Desert
+## Level 1 - The Desert :cactus:
 #### Spider
 #### Road Blocks
 #### Cacti
 
-## Level 2 - The Bayou
+## Level 2 - The Bayou :crocodile:
 #### Frogs
 #### Bears
 #### Crocodiles
 #### Logs
 #### Trees
 
-## Level 3 - Mars
+## Level 3 - Mars :alien:
 #### Alien Insects
 #### Alien Gargoyle
 #### Robocops 
