@@ -56,9 +56,9 @@ Avoid these at all costs!
 
 ## Level 3 - Mars :alien:
 #### Alien Insects
-#### Alien Gargoyle
+#### Alien Gargoyles
 #### Robocops 
-#### Spacepods
+#### Space Pods
 
 ## Power Ups :exclamation:
 Use these to your advantage!
