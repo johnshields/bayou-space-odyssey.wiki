@@ -18,11 +18,9 @@ Fight through all 3 levels and collect as many Bolts as you can! Whoever Collect
 
 ###### Playable versions:
 
-[Windows 64 bit](https://developer.cloud.unity3d.com/share/share.html?shareId=-k5HWV90dL)
+[Windows 64 bit](https://developer.cloud.unity3d.com/share/share.html?shareId=byF_j4hJYL)
 
-[Windows 32 bit](https://developer.cloud.unity3d.com/share/share.html?shareId=-kpuBQAAuU)
-
-Click on the version your device can play. Download the .zip file.
+Click on the hyperlink. Download the .zip file.
 Right click on the .zip file and extract it to a folder of your choice.
 Go into the folder and double click the .exe file to launch the Game. Have a blast! :rocket:
 
