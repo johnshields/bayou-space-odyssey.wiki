@@ -23,8 +23,48 @@ Fight through all 3 levels and collect as many Bolts as you can! Whoever Collect
 Click on the hyperlink. Download the .zip file.
 Right click on the .zip file and extract it to a folder of your choice.
 Go into the folder and double click the .exe file to launch the Game. Have a blast! :rocket:
+***
+# Gameplay
+## Controls :running:
+W, 1, T and ↑ move the character FOWARD.
+S, 2, G and ↓ MOVE the character BACKWARD.
+A, 3, F and ← move the character LEFT.
+D, H, 4 and → move the character RIGHT.
+SPACE BAR to make the character JUMP.
+
+## Score System 
+Collect bolts throughout the Levels to get a score.
+## Bolts :nut_and_bolt:
+#### Bolt = +1 
+#### Double Bolt = +2
+#### Golden Bolt = +10
+#### Portal Bolt = +10
+
+## Enemies & Obstacles :smiling_imp:
+## Level 1 - The Desert
+#### Spider
+#### Road Blocks
+#### Cacti
+
+## Level 2 - The Bayou
+#### Frogs
+#### Bears
+#### Crocodiles
+#### Logs
+#### Trees
+
+## Level 3 - Mars
+#### Alien Insects
+#### Alien Gargoyle
+#### Robocops 
+#### Spacepods
+
+## Power Ups :exclamation:
+#### Invincible 
+#### Double Bolts
 
 ***
+#
 # Game Documentation 
 ## Design Document
 The Design Document of the Game can be found [here](https://github.com/johnshields/MAD_3_Game/blob/main/Plans%20%26%20Documentation/docs/Design%20Document.pdf).
