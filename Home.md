@@ -32,8 +32,8 @@ Go into the folder and double click the .exe file to launch the Game. Have a bla
 #### D, H, 4 and → move the character RIGHT.
 #### SPACE BAR to make the character JUMP.
 
-## Score System 
-Collect bolts throughout the Levels to get a score.
+## Score System :100: 
+Collect Bolts throughout the Levels to get a score.
 ## Bolts :nut_and_bolt:
 #### Bolt = +1 
 #### Double Bolt = +2
