@@ -26,11 +26,11 @@ Go into the folder and double click the .exe file to launch the Game. Have a bla
 ***
 # Gameplay
 ## Controls :running:
-W, 1, T and ↑ move the character FOWARD.
-S, 2, G and ↓ MOVE the character BACKWARD.
-A, 3, F and ← move the character LEFT.
-D, H, 4 and → move the character RIGHT.
-SPACE BAR to make the character JUMP.
+#### W, 1, T and ↑ move the character FOWARD.
+#### S, 2, G and ↓ MOVE the character BACKWARD.
+#### A, 3, F and ← move the character LEFT.
+#### D, H, 4 and → move the character RIGHT.
+#### SPACE BAR to make the character JUMP.
 
 ## Score System 
 Collect bolts throughout the Levels to get a score.
