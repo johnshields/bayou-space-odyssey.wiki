@@ -77,7 +77,7 @@ The Developer Diary can be found [here](https://github.com/johnshields/Mobile-Ap
 A Test Plan of the Game can be found [here](https://github.com/johnshields/MAD_3_Game/blob/main/Plans%20%26%20Documentation/docs/Game%20Test%20Plan.pdf).
 
 ## Music Credits
-All music are sound effects are credited [here](https://github.com/johnshields/MAD_3_Game/wiki/Music-Credits).
+All music and sound effects are credited [here](https://github.com/johnshields/MAD_3_Game/wiki/Music-Credits).
 
 ## References
 All references can be found [here](https://github.com/johnshields/MAD_3_Game/wiki/References).
