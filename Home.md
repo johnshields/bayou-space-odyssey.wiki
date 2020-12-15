@@ -62,8 +62,8 @@ Avoid these at all costs!
 
 ## Power Ups :exclamation:
 Use these to your advantage!
-#### Invincible 
-#### Double Bolts
+#### ¡Invincible! 
+#### ¡Double Bolts!
 
 ***
 #
